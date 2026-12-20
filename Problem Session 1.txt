@@ -1,5 +1,5 @@
 Problem Session 1
-P1-1: không hiểu =(
+P1-1: a)(f1, f5, f2, f3, f4) d)({f2, f5}, f3, f1, f4)
 P1-2:
 void swap_ends(deque<int> &D) {
     if (D.size() <= 1) return;
@@ -17,7 +17,7 @@ void shift_left(deque<int> &D, int k) {
         D.push_back(x);
     }
 }
-P1-3: không hiểu lun=(
+P1-3: Ta sử dụng 2 stack S1,S2 để xây dựng cấu trúc deque. Trong đó, S1 lưu trữ các phần tử ở đầu dãy và S2 lưu trữ các phần tử ở cuối dãy. Đỉnh của S1 tương ứng với phần tử đầu tiên của dãy, còn đỉnh của S2 tương ứng với phần tử cuối cùng. Khi cần thêm phần tử vào đầu dãy, ta thực hiện thao tác push() trên S1. Tương tự, khi thêm phần tử vào cuối dãy, ta thực hiện push() trên S2.Khi cần xóa phần tử ở đầu, nếu S1 không rỗng, ta chỉ cần thực hiện pop() trên S1. Nếu S1 rỗng nhưng S2 còn phần tử, ta chuyển toàn bộ phần tử từ S2 sang S1, sau đó thực hiện thao tác xóa. Tương tự, khi xóa phần tử ở cuối, nếu S2 rỗng, ta chuyển các phần tử từ S1 sang S2 rồi thực hiện pop().
 P1-4: 
 void reorder_students(vector<int> &L) {
     int n = L.size() / 2;
